@@ -11,7 +11,7 @@ MONGO_URI = os.getenv("MONGO_URI", "mongodb://localhost:27017")
 client = AsyncIOMotorClient(MONGO_URI)
 
 # Select database and collection
-db = client.medical_ai_db
+db = client.pneumonia_db
 reports_collection = db.reports
 
 # Pydantic Schema for validation
