@@ -1,3 +1,0 @@
-1.balanced dataset. normal=x images ,abnoraml =x
-
-
