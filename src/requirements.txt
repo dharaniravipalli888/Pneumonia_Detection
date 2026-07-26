@@ -1,0 +1,14 @@
+tensorflow==2.10.0
+protobuf==3.19.6
+fastapi
+uvicorn
+motor
+pydantic
+python-multipart
+python-dotenv
+aiohttp
+opencv-python
+matplotlib
+pillow
+numpy<2.0.0
+requests

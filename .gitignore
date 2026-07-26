@@ -1,0 +1,19 @@
+# Virtual Environments
+myenv/
+venv/
+env/
+
+# Datasets
+data/
+
+# API Keys and Secrets
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs
+.vscode/
+.idea/
